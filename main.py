@@ -1,5 +1,8 @@
 """Pump.fun Paper Sprint (free entry, six hours) bot: ranked momentum, capital-scaled.
 
+Revision note: exits are evaluated before entries every slot, so a
+position in trouble is never crowded out by a fresh buy signal.
+
 Protocol (pumpfun-replay/v2, wire agent-fun/replay/v2): the harness sends one
 ``hello`` line first (paper capital, caps, fees, seed), then one ``batch``
 line per slot with that slot's events (CreateEvent / TradeEvent /
